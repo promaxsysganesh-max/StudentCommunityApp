@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 3;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero * {
+  position: relative;
+}
+
+.hero {
+  height: 100vh;
+  background-image: url("StudentApp-headerBackground.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.overlay p {
+  max-width: 600px;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.overlay button {
+  padding: 14px 28px;
+  font-size: 16px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f9fafb;
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 16px;
+  color: #374151;
+}
+
+/* FEATURES */
+.features {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-size: 18px;
+}
+
+/* CTA */
+.cta {
+  padding: 60px 20px;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.cta p {
+  margin-bottom: 20px;
+}
+
+.cta button {
+  padding: 14px 28px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: #e5e7eb;
+  text-align: center;
+  padding: 15px;
+}
+
+.card {
+  height: 180px;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+
+  position: relative;
+  overflow: hidden;
+
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+}
+
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 1;
+  background: rgba(0, 0, 0, 0.75);
+}
+
+
+.card * {
+  position: relative;
+}
+
+.hostel { background-image: url("hostelPG.avif"); }
+.food { background-image: url("mess-meals.avif"); }
+.laundry { background-image: url("laundry"); }
+.books { background-image: url("notebookbooks.jpg"); }
+.medical { background-image: url("medical.webp"); }
+.transport { background-image: url("transport.jpg"); }
+.events { background-image: url("events.avif"); }
+.essentials { background-image: url("eseentials.png"); }
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  inset: 5;
+}
+
+.card span {
+  background: rgba(0,0,0,0.3);
+  border-radius: 8px;
+}
